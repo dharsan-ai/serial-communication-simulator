@@ -27,4 +27,4 @@ GUI simulation
 Error detection
 Real hardware integration
 👨‍💻 Author
-Santhosa Priyan
+dharsan a i
